@@ -1,9 +1,9 @@
 {
   "name": "platformer-race-server",
-  "version": "1.0.0",
-  "description": "2-player race server (WebSocket rooms + email OTP login)",
+  "version": "2.0.0",
+  "description": "2-player race room server (no login)",
   "main": "server.js",
   "scripts": { "start": "node server.js" },
   "engines": { "node": ">=18" },
-  "dependencies": { "ws": "^8.18.0", "nodemailer": "^6.9.0" }
+  "dependencies": { "ws": "^8.18.0" }
 }
